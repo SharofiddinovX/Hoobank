@@ -1,0 +1,22 @@
+.Raqam{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+} 
+.Raqam .p1{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 40.89px;
+line-height: 130%;
+letter-spacing: 0px;
+color: #FFFFFF;
+}
+.Raqam .p2{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 20.45px;
+line-height: 130%;
+letter-spacing: 0px;
+text-transform: uppercase;
+color: #33BBCF;
+}

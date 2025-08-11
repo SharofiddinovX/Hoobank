@@ -1,0 +1,23 @@
+.cont{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    align-items: center;
+    margin-top: 150px;
+    width: 1170px;
+height: 293px;
+border-radius: 20px;
+background: linear-gradient(144.39deg, #FFFFFF -278.56%, #6D6D6D -78.47%, #11101D 91.61%);
+margin-left: 150px;
+}
+.com{
+    width: 400px;
+    color: white;
+
+}
+.butt{
+    width: 170px;
+height: 64px;
+background: linear-gradient(157.81deg, #DEF9FA -43.27%, #BEF3F5 -21.24%, #9DEDF0 12.19%, #7DE7EB 29.82%, #5CE1E6 51.94%, #33BBCF 90.29%);
+border-radius: 10px;
+}

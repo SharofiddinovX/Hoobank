@@ -1,0 +1,35 @@
+.h{
+    width: 312px;
+height: 64px;
+font-family: Poppins;
+font-weight: 400;
+font-size: 18px;
+color: #FFFFFFB2;
+display: flex;
+align-items: center;
+
+
+}
+.Foter{
+    justify-content: space-evenly;
+    justify-content: center;
+    margin-left: 250px;
+}
+.linkss{
+  
+    color: white;
+text-decoration: none;
+list-style: none;
+gap: 50px;
+justify-content: center;
+align-items: center;
+}
+.linklae{
+    display: flex;
+    justify-content: center;
+    margin-top: -170px;
+    margin-left: 100px;
+}
+.container{
+    margin-top: 150px;
+}

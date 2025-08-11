@@ -1,0 +1,61 @@
+ .Header2-text .p1{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 48px;
+line-height: 160%;
+letter-spacing: 1%;
+width: 622px;
+height: 154px;
+top: 1113px;
+left: 135px;
+color: #FFFFFF;
+ }
+.Header2-text .p2{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 18px;
+line-height: 170%;
+letter-spacing: 1%;
+color: #FFFFFFB2;
+width: 570px;
+height: 93px;
+top: 1291px;
+left: 135px;
+
+}
+.header-button button{
+    width: 170px;
+height: 64px;
+top: 1432px;
+left: 135px;
+border-radius: 10px;
+background-color: #33BBCF;
+color: #00040E;
+border: none;
+}
+.Header2{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+ 
+.asdf{
+    display: flex;
+}
+.textt .p1{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 18px;
+line-height: 130%;
+letter-spacing: 1%;
+text-transform: capitalize;
+color: #FFFFFF;
+}
+.textt .p2{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFFB2;
+}

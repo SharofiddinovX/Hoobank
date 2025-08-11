@@ -1,0 +1,71 @@
+ .header-text .p1{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 17px;
+    width: 350px;
+color: white;
+background-color: #272727;
+border-radius: 15px;
+height: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-top: 50px;
+ }
+ .header-text .p2{
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 72px;
+    line-height: 140%;
+    letter-spacing: 1%;
+    width: 670px;
+height: 303px;
+    display: flex;
+color: #FFFFFF;
+ }
+ .header-text .p3{
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 72px;
+    line-height: 140%;
+    letter-spacing: 1%;
+    width: 670;
+height: 101;
+ 
+left: 135.41px;
+margin-top: -150px;
+  color: white;
+
+ }
+ .header-text .p4{
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 72px;
+    line-height: 140%;
+    letter-spacing: 1%;
+    width: 670;
+height: 101;
+ 
+left: 135.41px;
+ color: #5CE1E6;
+
+ margin-top: -300px;
+ }
+ .header-text img{
+    margin-top: -701px;
+ 
+ }
+ .Header{
+    display: flex;
+    justify-content: space-evenly;
+ }
+ .header-img img{
+    width: 669px;
+    height: 728px;
+ margin-left: 160px;
+    
+ }
+.imgm{
+   margin-left: 400px;
+margin-bottom: 200px;
+}
